@@ -1,1 +1,1 @@
-[hyip](https://github.com/hyip) - [**world**](https://github.com/hyip/world/wiki)  - [[Reserved]] - [[Reserved]] - [[Reserved]] - [[Reserved]] - [[Reserved]] - [[Reserved]] - [**info**](https://github.com/hyip/info) - [hyip](https://github.com/hyip)
+[hyip](https://github.com/hyip) - [**world**](https://github.com/hyip/world/wiki) - [[Reserved]] - [[Reserved]] - [[Reserved]] - [[Reserved]] - [[Reserved]] - [[Reserved]] - [**info**](https://github.com/hyip/info) - [hyip](https://github.com/hyip)
