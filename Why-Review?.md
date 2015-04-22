@@ -1,6 +1,6 @@
 #The Importance of Review
 
-Four major theories on forgetting include:
+Four major theories on forgetting include:   
 See the reference [_here_](http://faculty.bucks.edu/specpop/memory.htm).
 
 Fading. According to the fading theory, the trace or mark a memory etches into your brain is like a path you make in the woods when you continually walk along the same route. If you don't take that same path, it eventually becomes overgrown until it disappears. In the same way, facts that you learn are forgotten when you don't review them.
