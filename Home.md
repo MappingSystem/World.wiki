@@ -3,4 +3,4 @@ Welcome to the world wiki!
 
 ***
 
-[[What next..|Reserved1]]
+[[What Next..|Reserved1]]
