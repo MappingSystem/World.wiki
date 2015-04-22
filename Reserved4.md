@@ -2,4 +2,4 @@
 
 ***
 
-[[What next..|The End]]
+[[What Next..|The End]]
