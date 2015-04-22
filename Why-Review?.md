@@ -19,7 +19,7 @@ Remembering what you have heard in lectures is even more difficult to recall bec
 The conclusions to be made from these studies?
 
     Without review, most information will be lost from memory.    
-    The best time to review materials is within a day or two after the material has been read or presented in lecture.
+    The best time to review materials is within a day or two.
 
 
 The best way to study for a quiz or test is to keep the memory fresh on an ongoing basis. If you wait to review the information till the night before the test (let's say after 28 days), you will have forgotten 81% of the material and will have to study a lot longer to be sufficiently prepared for the test.
