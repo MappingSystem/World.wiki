@@ -17,8 +17,8 @@ A famous study on forgetting textbook materials compared the percentage of mater
 Remembering what you have heard in lectures is even more difficult to recall because you are not able to slow down, pause, reflect, or to reread unless you take excellent notes! In a study on recall after listening to a seminar, students forgot more than 90% of the points from the lecture after 14 days!
 
 The conclusions to be made from these studies?
-Without review, most information will be lost from memory.
-The best time to review materials is within a day or two after the material has been read or presented in lecture.
+`Without review, most information will be lost from memory.`
+`The best time to review materials is within a day or two after the material has been read or presented in lecture.`
 
 The best way to study for a quiz or test is to keep the memory fresh on an ongoing basis. If you wait to review the information till the night before the test (let's say after 28 days), you will have forgotten 81% of the material and will have to study a lot longer to be sufficiently prepared for the test.
 
