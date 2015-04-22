@@ -1,4 +1,4 @@
-#How We Forget and the Importance of Review
+#The Importance of Review
 
 Four major theories on forgetting include:
 
