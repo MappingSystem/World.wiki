@@ -47,7 +47,7 @@ You can learn to remember more effectively if you learn and use the four keys de
 **Repeat what you wish to learn until you overlearn it**. Say it in your own words. Even though you've already learned something, go over it one more time. Research shows that the time you spend on overlearning and putting ideas into your own words will pay off by making recall easier and more complete.
 
 It is vital that the scope and depth of the review is well defined.    
-Taken this [_FIDIC_](http://fidic.org/node/746) as Reference. The Review may include some or all of the following:
+Taken this [_FIDIC_](http://fidic.org/node/746) as the reference. The Review may include some or all of the following:
 
 - Review of concepts, inputs and assumptions
 - Review of load paths or processes
