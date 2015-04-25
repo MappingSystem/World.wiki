@@ -1,4 +1,4 @@
-Here is our **rating** wiki:    
+Here is our **world** wiki:    
 [![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)](https://github.com/hyip)    
 You are here :point_down:    
 [![Flow](https://hyipworld.github.io/images/github/doc/world.png)](https://github.com/bramp/js-sequence-diagrams)
