@@ -1,8 +1,6 @@
-[hyip](https://github.com/hyip) - [**world**](https://github.com/hyip/world/wiki) - [[Home]] - [[Reserved1]] - [[Reserved2]] - [[Reserved3]] - [[Reserved4]] - [[Why Review?]] - [**info**](https://github.com/hyip/info) - [hyip](https://github.com/hyip)
-***
 ## License
 
-This documentation is license under Apache License, Version 2.0.
+This documentation is licensed under Apache License, Version 2.0.
 
 > Copyright (c) 2014-2015 The HYIP Project
 > 
