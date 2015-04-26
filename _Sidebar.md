@@ -1,27 +1,32 @@
-Here is our **world** wiki:    
+## Organization
+You are browsing our **world** wiki:        
 [![HYIP Project](https://avatars2.githubusercontent.com/u/8466209?v=3&s=460)](https://github.com/hyip)    
-You are here :point_down:    
-[![Flow](https://hyipworld.github.io/images/github/doc/world.png)](https://github.com/bramp/js-sequence-diagrams)
-
 ## Navigation
-* [Home](https://github.com/PhileCMS/Phile/wiki)
+* [Home](https://github.com/hyip)
+* [Project Info](https://github.com/hyip/info)
+* [Our Repositories](https://github.com/hyip?tab=repositories)
+* [Current Repository](https://github.com/hyip/world)
+* [Document Repository](https://github.com/hyip/world/wiki)
 
-### Developer
-* [Introduction](%5BDEVELOPER%5D-Introduction)
-* [Developer-Guidelines](%5BDEVELOPER%5D-Developer-Guidelines)
-* [Service-Locator](%5BDEVELOPER%5D-Service-Locator)
-* [Event-System](%5BDEVELOPER%5D-Event-System)
-* [Data Storage Engine](%5BDEVELOPER%5D-Data-Storage-Engine)
-* [Use Core Classes](%5BDEVELOPER%5D-Use-Core-Classes)
-* [Plugins](%5BDEVELOPER%5D-Plugins)
+### Contents
+* [[Introduction]]
+* [[Reserved1]]
+* [[Reserved2]]
+* [[Reserved3]]
+* [[Reserved4]]
+* [[Reserved5]]
 
-### How-To
-* [Installation](%5BHOW-TO%5D-Installation)
-* [How-To Blog](%5BHOW-TO%5D-How-To-Blog)
-* [Pagination](%5BHOW-TO%5D-Pagination)
-* [Using Nginx](%5BHOW-TO%5D-Using-Nginx-with-Phile)
+### Library
+* [Forked Application List](%5BHOW-TO%5D-Installation)
+* [External Sources](%5BHOW-TO%5D-How-To-Blog)
+* [Online Test](%5BHOW-TO%5D-Pagination)
+* [Update](%5BHOW-TO%5D-Using-Nginx-with-Phile)
 
-### Community
-* [Sites using Phile](%5BCOMMUNITY%5D-Sites-using-Phile)
-* [Plugins](%5BCOMMUNITY%5D-Plugins)
-* [Themes](%5BCOMMUNITY%5D-Themes)
+### Our Team
+* [Sites Online](%5BCOMMUNITY%5D-Sites-using-Phile)
+* [Community](%5BCOMMUNITY%5D-Plugins)
+* [Update](%5BCOMMUNITY%5D-Themes)
+
+###Mapping
+Here :point_down: you are currently         
+[![Flow](https://hyipworld.github.io/images/github/doc/world.png)](https://github.com/hyip/info/wiki/%5BFlow%5D-Overall-Flow-Diagram)    
