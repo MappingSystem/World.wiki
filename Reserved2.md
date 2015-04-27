@@ -6,8 +6,8 @@
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
       <th>[[:arrow_backward:|Reserved1]] [[Prev|Reserved1]]</th>
       <th>[[:repeat:|Reserved2]] [[Reload|Reserved2]]</th>
-      <th>[[Next|Reserved3]] [[:arrow_forward:|Reserved5]]</th>
-      <th>[[Last|Reserved3]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[Next|Reserved3]] [[:arrow_forward:|Reserved3]]</th>
+      <th>[[Last|Why Review?]] [[:fast_forward:|Why Review?]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyip/info/wiki/Introduction]]</th>
     </tr>
@@ -25,7 +25,7 @@ Reserved2
       <th>[[:arrow_backward:|Reserved1]] [[Prev|Reserved1]]</th>
       <th>[[:repeat:|Reserved2]] [[Reload|Reserved2]]</th>
       <th>[[Next|Reserved3]] [[:arrow_forward:|Reserved5]]</th>
-      <th>[[Last|Reserved3]] [[:fast_forward:|Reserved5]]</th>
+      <th>[[Last|Why Review?]] [[:fast_forward:|Why Review?]]</th>
       <th>[[:arrow_down_small:|https://github.com/hyip/info]]</th>
       <th>[[:arrow_double_down:|https://github.com/hyip/info/wiki/Introduction]]</th>
     </tr>
