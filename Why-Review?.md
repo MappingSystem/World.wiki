@@ -4,7 +4,7 @@
       <th>[[:arrow_double_up:|https://github.com/hyip/script/wiki/Introduction]]</th>
       <th>[[:arrow_up_small:|https://github.com/hyipinfo/hyipinfo.github.io/wiki/Introduction]]</th>
       <th>[[:rewind:|Introduction]] [[Intro|Introduction]]</th>
-      <th>[[:arrow_backward:|Reserved4]] [[Prev|Reserved4]]</th>
+      <th>[[:arrow_backward:|Reserved4]] [[Prev|Reserved5]]</th>
       <th>[[:repeat:|Why Review?]] [[Reload|Why Review?]]</th>
       <th>Last :arrow_forward:</th>
       <th>[[Next|https://github.com/hyip/info]] [[:fast_forward:|https://github.com/hyip/info]]</th>
