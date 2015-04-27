@@ -30,4 +30,4 @@ You are browsing our **world** wiki:
 
 ###Mapping
 Here :point_down: you are currently         
-[![Flow](https://hyipworld.github.io/images/github/doc/world.png)](https://github.com/hyip/info/wiki/%5BFlow%5D-Overall-Flow-Diagram)    
+[![Flow](https://hyipworld.github.io/images/github/doc/world.png)](https://github.com/hyip/info/wiki/%5BMapping%5D-Overall)    
