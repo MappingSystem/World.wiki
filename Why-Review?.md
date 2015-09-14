@@ -59,7 +59,7 @@ You can learn to remember more effectively if you learn and use the four keys de
 
 **Relate the ideas and information you wish to remember to each other and to ideas and information you already know**. When you relate information to other information, you create a chain of memories which lead to one another. When you label an information chain or group of ideas, you create a kind of "file" that makes it easy to locate and remember the information. (See Mnemonic Devices.)
 
-**Repeat what you wish to learn until you overlearn it**. [Say it in your own words](https://en.wikipedia.org/wiki/User:Hyipworld/High-yard_investment_program). Even though you've already learned something, go over it one more time. Research shows that the time you spend on overlearning and putting ideas into your own words will pay off by making recall easier and more complete.
+**Repeat what you wish to learn until you overlearn it**. Say it in your own words. Even though you've already learned something, go over it one more time. Research shows that the time you spend on over learning and [putting ideas into your own words](https://en.wikipedia.org/wiki/User:Hyipworld/High-yard_investment_program) will pay off by making recall easier and more complete.
 
 It is vital that the scope and depth of the review is well defined.    
 Taken this [_FIDIC_](http://fidic.org/node/746) as the reference. The Review may include some or all of the following:
