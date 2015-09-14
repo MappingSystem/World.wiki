@@ -4,6 +4,7 @@ You are browsing our **world** wiki:
 ## Navigation
 * [Home](https://github.com/hyip)
 * [Project Info](https://github.com/hyip/info)
+* [Our Main Site](http://hyip.world/)
 * [Our Repositories](https://github.com/hyip?tab=repositories)
 * [Current Repository](https://github.com/hyip/world)
 * [Document Repository](https://github.com/hyip/world/wiki)
