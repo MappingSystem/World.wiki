@@ -4,10 +4,12 @@ You are browsing our **world** wiki:
 ## Navigation
 * [Home](https://github.com/hyip)
 * [Concept](https://github.com/hyip/info/wiki/Mapping)
+* [About Us](https://about.me/hyipmonitor)
 * [Project Info](https://github.com/hyip/info)
 * [Project Map](https://github.com/hyip/info/wiki/maps)
 * [Our Main Site](http://hyip.world/)
 * [Our Main Blog](https://tophyipmonitor.wordpress.com/)
+* [Our Hyip Rating](http://all.hyip.world/)
 * [Our Repositories](https://github.com/hyip?tab=repositories)
 * [Current Repository](https://github.com/hyip/world)
 * [Document Repository](https://github.com/hyip/world/wiki)
