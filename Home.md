@@ -56,7 +56,7 @@ You are browsing our **world** wiki:
 
 ###Mapping
 You are here :point_down: currently         
-[![Flow](https://hyipworld.github.io/images/github/doc/world.png)](https://github.com/hyip/info/wiki/maps)    
+[![Flow](https://hyipworld.github.io/images/github/doc/world.png)](https://github.com/hyip/info/wiki/maps#by-mapping-diagram)    
 ***
 <table>
   <thead>
