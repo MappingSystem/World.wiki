@@ -36,4 +36,4 @@ You are browsing our **world** wiki:
 
 ###Mapping
 Here [[:point_down:|https://tophyipmonitor.wordpress.com/hyip-world/mapping/map_route_24/#main]] you are currently         
-[![Flow](https://tophyipmonitor.files.wordpress.com/2015/10/map_route_24.png)](https://github.com/hyip/info/wiki/maps#by-mapping-diagram)
+[![Flow](https://tophyipmonitor.files.wordpress.com/2015/10/map_route_24.png)](https://github.com/hyip/world/wiki#mapping)
