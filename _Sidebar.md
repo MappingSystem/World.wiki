@@ -10,6 +10,8 @@ You are browsing our **world** wiki:
 * [Our Main Site](http://hyip.world/)
 * [Our Main Blog](https://tophyipmonitor.wordpress.com/)
 * [Our Hyip Rating](http://all.hyip.world/)
+* [Our Hyip Monitor](http://hyipmonitors.info/)
+* [Our Script Portal](http://hyipscript.sourceforge.net/)
 * [Our Repositories](https://github.com/hyip?tab=repositories)
 * [Current Repository](https://github.com/hyip/world)
 * [Document Repository](https://github.com/hyip/world/wiki)
